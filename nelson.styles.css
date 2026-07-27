@@ -195,7 +195,7 @@ img{
 
 /* ---------- SMALL SCREEN STYLES ---------- */
 /* --------------- BEGIN SMALL SCREEN SIZES --------------- */
-@media screen and (min-width: 580px){
+@media screen and (min-width: 620px){
     header, footer{
         background-color: var(--lime-green);
         color: var(--dark-gray);
@@ -303,17 +303,19 @@ img{
 
 /* ---------- ADJUSTING RESPONSIVE IMAGE SIZE ---------- */
 /* --------------- BEGIN RESPONSIVE IMAGE ADJUST SIZES --------------- */
-    /* img{
+@media screen and (min-width: 1280px){
+    img{
         width: 300px;
         max-width: 300px;
-    } */
+    }
+}
 /* --------------- END RESPONSIVE IMAGE ADJUST SIZES --------------- */
 
 
 
 /* ---------- EXTRA LARGE SCREEN STYLES ---------- */
 /* --------------- BEGIN EXTRA LARGE SCREEN SIZES --------------- */
-@media screen and (min-width: 1210px){
+@media screen and (min-width: 1380px){
     header, footer{
         background-color: var(--orange);
         padding-left: 5%;
