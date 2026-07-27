@@ -1,4 +1,3 @@
-/* YOUR NAME GOES HERE */
 /* Mariah Nelson */
 
 /* --------------- ADD CSS RESET TO THE FILE HERE --------------- */
@@ -76,14 +75,15 @@ table {
 
 
 
-/* ----- CHECK FOR USER DARK MODE PREFERENCE ----- */
+/* ----- CHECK FOR USER DARK MODE PREFERENCE ----- */ /*https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme */
 /* --------------- BEGIN USER PREFERS DARK COLOR SCHEME QUERY --------------- */
-
+@media (prefers-color-scheme: dark){
 /* CHANGE THE BODY'S BACKGROUND COLOR TO THE DARK GRAY IF THE USER PREFERS DARK MODE */
-
+    body{
+        background-color: var(--dark-gray);
+    }
 /* --------------- END USER PREFERS DARK COLOR SCHEME QUERY --------------- */
-
-
+}
 
 /* ----- HEADINGS ----- */
 h1, h2, h3, h4{
